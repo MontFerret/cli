@@ -738,6 +738,9 @@ ferret config unset policy-http-allowed-hosts
 
 ## Development
 
+Use the [local verification guide](docs/maintainers/development.md#verification) to choose checks and
+[REVIEW.md](REVIEW.md) to review and report the change.
+
 From the checkout described under Installation, build and test locally:
 
 ```bash
