@@ -7,6 +7,9 @@
 	<a href="https://github.com/MontFerret/cli/actions">
 		<img alt="Build Status" src="https://github.com/MontFerret/cli/workflows/build/badge.svg">
 	</a>
+	<a href="https://t.me/montferret_chat">
+		<img alt="Telegram Group" src="https://raw.githubusercontent.com/Patrolavia/telegram-badge/master/chat.svg">
+	</a>
 	<a href="https://github.com/MontFerret/cli/releases">
 		<img alt="Ferret release" src="https://img.shields.io/github/release/MontFerret/cli.svg">
 	</a>
