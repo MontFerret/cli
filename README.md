@@ -7,9 +7,6 @@
 	<a href="https://github.com/MontFerret/cli/actions">
 		<img alt="Build Status" src="https://github.com/MontFerret/cli/workflows/build/badge.svg">
 	</a>
-	<a href="https://discord.gg/kzet32U">
-		<img alt="Discord Chat" src="https://img.shields.io/discord/501533080880676864.svg">
-	</a>
 	<a href="https://github.com/MontFerret/cli/releases">
 		<img alt="Ferret release" src="https://img.shields.io/github/release/MontFerret/cli.svg">
 	</a>
